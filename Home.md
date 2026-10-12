@@ -15,6 +15,7 @@ and the whole setup to a JSON **configuration package**.
 |---|---|
 | [Getting started](Getting-Started) | Run it locally, on simple hosting, or with Docker |
 | [User guide](User-Guide) | Designing, connecting, copy/paste, drag-and-drop, keyboard shortcuts |
+| [Load from Azure](Load-from-Azure) | Sign in and draw your real Azure environment as a blueprint |
 | [Naming conventions](Naming-Conventions) | Patterns, tokens, per-type and per-object overrides, Azure naming rules |
 | [Diagram styles and detail levels](Diagram-Styles) | Display styles, high-level vs. detailed views, attribute selection |
 | [Exports](Exports) | PNG, PDF, SVG, draw.io, ArchiMate |

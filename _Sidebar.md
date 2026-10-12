@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Getting started](Getting-Started)
 - [User guide](User-Guide)
+- [Load from Azure](Load-from-Azure)
 - [Naming conventions](Naming-Conventions)
 - [Diagram styles](Diagram-Styles)
 - [Exports](Exports)
